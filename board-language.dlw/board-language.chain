@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 93
 slug  : board-language
 seal  : 4c39f6c0fecc45661bceeaed08fcba91058526f0e926b1975e46e0c8e5492bcc
-prev  : 463c3666aa78ab75a4aa51ba2bda043064f0d36563bdb79185813cfb4579221d
-link  : c19ecca40cb68c1e848da8edec093c73ab833506f04c05e5ec5e082d1b8755bc
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : 36be43a099b9ac453fe3b5d9b7ca376f75ad4ac1fa328c85bc267f61e9f2f533
+link  : e6e107b9f72fecf8d47841510a19c85cbfc152098e4b542d67c5f1dce702ae5d
+head  : f7444724835fd968bd2eac85811f9fa823a18d20a57907b4fade8d96b70b5409
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
